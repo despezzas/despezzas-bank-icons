@@ -83,6 +83,7 @@ export type BankSlug =
   | 'dock'
   | 'elo'
   | 'flash'
+  | 'havan'
   | 'hipercard'
   | 'infinitepay'
   | 'inter'

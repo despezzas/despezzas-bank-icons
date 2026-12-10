@@ -5,7 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test('catálogo consistente', () {
-    expect(DzBankLogos.all, hasLength(343));
+    expect(DzBankLogos.all, hasLength(344));
     final slugs = DzBankLogos.all.map((b) => b.slug).toSet();
     expect(slugs, hasLength(DzBankLogos.all.length));
     for (final b in DzBankLogos.all) {
@@ -51,7 +51,7 @@ void main() {
     );
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
     await tester.pumpAndSettle();
-    expect(find.byType(SvgPicture), findsNWidgets(343));
+    expect(find.byType(SvgPicture), findsNWidgets(344));
     expect(tester.takeException(), isNull);
   });
 

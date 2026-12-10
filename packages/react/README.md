@@ -1,11 +1,11 @@
 <!-- GERADO por scripts/build.mjs a partir de catalog.json e svg/ — não edite à mão. Edite docs/README.react.md. -->
 <p align="center">
-  <img src="../../assets/banner.png" alt="Despezzas Bank Icons: 343 logos de bancos e cartões" width="100%">
+  <img src="../../assets/banner.png" alt="Despezzas Bank Icons: 344 logos de bancos e cartões" width="100%">
 </p>
 
 # @despezzas/bank-icons
 
-Os logos de bancos e cartões do [Despezzas](https://despezzas.com) para React: **343 instituições de 6 países**, todas no mesmo formato de azulejo quadrado de cantos retos, prontas para listas de contas, seletores e extratos.
+Os logos de bancos e cartões do [Despezzas](https://despezzas.com) para React: **344 instituições de 6 países**, todas no mesmo formato de azulejo quadrado de cantos retos, prontas para listas de contas, seletores e extratos.
 
 - **Um formato só**: quadrado 64×64 sem cantos arredondados, a marca original centralizada e no mesmo tamanho óptico. Lado a lado, nenhum logo parece maior ou menor que o outro.
 - **A marca de cada banco, sem redesenho**: forma e cores originais, sobre a cor de fundo da própria marca.
@@ -160,9 +160,9 @@ Tipos exportados: `BankLogo`, `BankLogoProps` e, em `/all`, `BankSlug`, `BankCou
 
 ## Catálogo
 
-<img src="../../assets/catalog.png" alt="Os 343 logos" width="100%">
+<img src="../../assets/catalog.png" alt="Os 344 logos" width="100%">
 
-### Brasil (83)
+### Brasil (84)
 
 <table>
 <tr>
@@ -220,72 +220,73 @@ Tipos exportados: `BankLogo`, `BankLogoProps` e, em `/all`, `BankSlug`, `BankCou
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/flash.svg" width="40" height="40" alt="Flash"><br><b>Flash</b><br><sub><code>FlashLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/havan.svg" width="40" height="40" alt="Havan"><br><b>Havan</b><br><sub>Cartão Havan</sub><br><sub><code>HavanLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/hipercard.svg" width="40" height="40" alt="Hipercard"><br><b>Hipercard</b><br><sub><code>HipercardLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/infinitepay.svg" width="40" height="40" alt="Infinity Pay"><br><b>Infinity Pay</b><br><sub><code>InfinitepayLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/inter.svg" width="40" height="40" alt="Inter"><br><b>Inter</b><br><sub><code>InterLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/investimentos-bb.svg" width="40" height="40" alt="Investimentos BB"><br><b>Investimentos BB</b><br><sub><code>InvestimentosBbLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/investimentos-bb.svg" width="40" height="40" alt="Investimentos BB"><br><b>Investimentos BB</b><br><sub><code>InvestimentosBbLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/ion.svg" width="40" height="40" alt="Íon"><br><b>Íon</b><br><sub><code>IonLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/itau.svg" width="40" height="40" alt="Itaú"><br><b>Itaú</b><br><sub><code>ItauLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/iti.svg" width="40" height="40" alt="Iti"><br><b>Iti</b><br><sub><code>ItiLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/mastercard.svg" width="40" height="40" alt="Mastercard"><br><b>Mastercard</b><br><sub><code>MastercardLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/mastercard.svg" width="40" height="40" alt="Mastercard"><br><b>Mastercard</b><br><sub><code>MastercardLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/meliuz.svg" width="40" height="40" alt="Méliuz"><br><b>Méliuz</b><br><sub><code>MeliuzLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/mercado-pago.svg" width="40" height="40" alt="Mercado Pago"><br><b>Mercado Pago</b><br><sub>MercadoPago</sub><br><sub><code>MercadoPagoLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/mercantil.svg" width="40" height="40" alt="Mercantil"><br><b>Mercantil</b><br><sub><code>MercantilLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/n26.svg" width="40" height="40" alt="N26"><br><b>N26</b><br><sub><code>N26Logo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/n26.svg" width="40" height="40" alt="N26"><br><b>N26</b><br><sub><code>N26Logo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/neon.svg" width="40" height="40" alt="Neon"><br><b>Neon</b><br><sub><code>NeonLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/next.svg" width="40" height="40" alt="Next"><br><b>Next</b><br><sub><code>NextLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/nordeste.svg" width="40" height="40" alt="Banco do Nordeste"><br><b>Banco do Nordeste</b><br><sub><code>NordesteLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/nu-invest.svg" width="40" height="40" alt="NuInvest"><br><b>NuInvest</b><br><sub><code>NuInvestLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/nu-invest.svg" width="40" height="40" alt="NuInvest"><br><b>NuInvest</b><br><sub><code>NuInvestLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/nubank.svg" width="40" height="40" alt="Nubank"><br><b>Nubank</b><br><sub><code>NubankLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/openbank.svg" width="40" height="40" alt="Openbank"><br><b>Openbank</b><br><sub><code>OpenbankLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/original.svg" width="40" height="40" alt="Banco Original"><br><b>Banco Original</b><br><sub><code>OriginalLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/pagseguro.svg" width="40" height="40" alt="PagBank"><br><b>PagBank</b><br><sub>PagSeguro</sub><br><sub><code>PagseguroLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/pagseguro.svg" width="40" height="40" alt="PagBank"><br><b>PagBank</b><br><sub>PagSeguro</sub><br><sub><code>PagseguroLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/palmeiras.svg" width="40" height="40" alt="Palmeiras"><br><b>Palmeiras</b><br><sub><code>PalmeirasLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/pan.svg" width="40" height="40" alt="Pan"><br><b>Pan</b><br><sub><code>PanLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/paulista.svg" width="40" height="40" alt="Banco Paulista"><br><b>Banco Paulista</b><br><sub><code>PaulistaLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/paypal.svg" width="40" height="40" alt="Paypal"><br><b>Paypal</b><br><sub><code>PaypalLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/paypal.svg" width="40" height="40" alt="Paypal"><br><b>Paypal</b><br><sub><code>PaypalLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/pernambucanas.svg" width="40" height="40" alt="Pernambucanas"><br><b>Pernambucanas</b><br><sub><code>PernambucanasLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/picpay.svg" width="40" height="40" alt="PicPay"><br><b>PicPay</b><br><sub><code>PicpayLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/players-bank.svg" width="40" height="40" alt="Players Bank"><br><b>Players Bank</b><br><sub><code>PlayersBankLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/porto-bank.svg" width="40" height="40" alt="Porto Bank"><br><b>Porto Bank</b><br><sub><code>PortoBankLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/porto-bank.svg" width="40" height="40" alt="Porto Bank"><br><b>Porto Bank</b><br><sub><code>PortoBankLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/rappi-bank.svg" width="40" height="40" alt="Rappi Bank"><br><b>Rappi Bank</b><br><sub><code>RappiBankLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/rchlo.svg" width="40" height="40" alt="Riachuelo"><br><b>Riachuelo</b><br><sub><code>RchloLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/recarga-pay.svg" width="40" height="40" alt="RercargaPay"><br><b>RercargaPay</b><br><sub><code>RecargaPayLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/renner.svg" width="40" height="40" alt="Renner"><br><b>Renner</b><br><sub><code>RennerLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/renner.svg" width="40" height="40" alt="Renner"><br><b>Renner</b><br><sub><code>RennerLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/rico.svg" width="40" height="40" alt="Rico"><br><b>Rico</b><br><sub><code>RicoLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/safra.svg" width="40" height="40" alt="Safra"><br><b>Safra</b><br><sub><code>SafraLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/santander.svg" width="40" height="40" alt="Santander"><br><b>Santander</b><br><sub><code>SantanderLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/sicoob.svg" width="40" height="40" alt="Sicoob"><br><b>Sicoob</b><br><sub><code>SicoobLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/sicoob.svg" width="40" height="40" alt="Sicoob"><br><b>Sicoob</b><br><sub><code>SicoobLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/sicredi.svg" width="40" height="40" alt="Sicredi"><br><b>Sicredi</b><br><sub><code>SicrediLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/sofisa.svg" width="40" height="40" alt="Sofisa"><br><b>Sofisa</b><br><sub><code>SofisaLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/superdigital.svg" width="40" height="40" alt="Superdigital"><br><b>Superdigital</b><br><sub><code>SuperdigitalLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/swile.svg" width="40" height="40" alt="Swile"><br><b>Swile</b><br><sub><code>SwileLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/swile.svg" width="40" height="40" alt="Swile"><br><b>Swile</b><br><sub><code>SwileLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/unicred.svg" width="40" height="40" alt="Unicred"><br><b>Unicred</b><br><sub><code>UnicredLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/uniprime.svg" width="40" height="40" alt="Uniprime"><br><b>Uniprime</b><br><sub><code>UniprimeLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/visa.svg" width="40" height="40" alt="Visa"><br><b>Visa</b><br><sub><code>VisaLogo</code></sub></td>
-<td align="center" valign="top" width="25%"><img src="../../dist/svg/will-bank.svg" width="40" height="40" alt="Will Bank"><br><b>Will Bank</b><br><sub><code>WillBankLogo</code></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="../../dist/svg/will-bank.svg" width="40" height="40" alt="Will Bank"><br><b>Will Bank</b><br><sub><code>WillBankLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/woop.svg" width="40" height="40" alt="Woop"><br><b>Woop</b><br><sub><code>WoopLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/xp.svg" width="40" height="40" alt="XP Banking"><br><b>XP Banking</b><br><sub>XP Investimentos</sub><br><sub><code>XpLogo</code></sub></td>
 <td align="center" valign="top" width="25%"><img src="../../dist/svg/z1.svg" width="40" height="40" alt="Z1"><br><b>Z1</b><br><sub><code>Z1Logo</code></sub></td>

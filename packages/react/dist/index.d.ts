@@ -172,6 +172,8 @@ export declare const DockLogo: BankLogo;
 export declare const EloLogo: BankLogo;
 /** Flash (BR) */
 export declare const FlashLogo: BankLogo;
+/** Havan, Cartão Havan (BR) */
+export declare const HavanLogo: BankLogo;
 /** Hipercard (BR) */
 export declare const HipercardLogo: BankLogo;
 /** Infinity Pay (BR) */
