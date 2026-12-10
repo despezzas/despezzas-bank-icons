@@ -135,5 +135,10 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Nainitalbank_Logo.svg",
   "retrieved": "2026-11-26",
   "notes": "English Wikipedia (non-free) SVG of the seal; its 9 embedded raster <image> overlays were removed (the vector paths alone render the full seal), strokes outlined. Matches the seal on nainitalbank.bank.in."
+ },
+ "havan": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Havan_logo.svg",
+  "retrieved": "2026-12-10",
+  "notes": "Wikimedia Commons 2019 logo (PD-textlogo; Commons source: logodownload.org). No Havan logo on the old CDN (404). Tile: only the ellipse + H emblem, in white on Havan blue #0C3BDD, like the favicon of havan.com.br and the Havan app icon; blue from the official https://www.havan.com.br/static/version1796236209/frontend/Havan/themeDefault/pt_BR/images/svg/logo-havan-slim-sidebar.svg (fill #0C3BDD, matches the favicon). Emblem width = favicon proportion (110/150) x 64 x 1.08, as the generator does for logos with background."
  }
 }

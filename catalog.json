@@ -893,6 +893,18 @@
   ]
  },
  {
+  "slug": "havan",
+  "folder": "svgs",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Havan_logo.svg",
+  "names": [
+   "Havan",
+   "Cartão Havan"
+  ],
+  "countries": [
+   "BR"
+  ]
+ },
+ {
   "slug": "hipercard",
   "folder": "svgs",
   "source": "https://cdn.despezzas.com.br/svgs/hipercard.svg",
